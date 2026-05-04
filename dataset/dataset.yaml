@@ -1,0 +1,48 @@
+train: images
+val: images
+
+nc: 42
+
+names:
+  - Person
+  - Man
+  - Woman
+  - Boy
+  - Girl
+  - Car
+  - Bus
+  - Truck
+  - Bicycle
+  - Motorcycle
+  - Airplane
+  - Boat
+  - Train
+  - Dog
+  - Cat
+  - Horse
+  - Elephant
+  - Bird
+  - Bottle
+  - Wine glass
+  - Plate
+  - Bowl
+  - Spoon
+  - Fork
+  - Knife
+  - Chair
+  - Table
+  - Bed
+  - Laptop
+  - Mobile phone
+  - Mouse
+  - Clock
+  - Watch
+  - Handbag
+  - Backpack
+  - Suitcase
+  - Sunglasses
+  - Hat
+  - Book
+  - Pen
+  - Flower
+  - Plant

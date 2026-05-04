@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Image Detection</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Image Object Detection</h1>
+
+<p>Upload an image to detect objects</p>
+
+<form action="/upload_image" method="post" enctype="multipart/form-data">
+
+<input type="file" name="file" required>
+
+<br>
+
+<button type="submit">Detect Objects</button>
+
+</form>
+
+{% if result %}
+
+<h2>Detection Result</h2>
+
+<img src="{{ url_for('static', filename=result) }}" class="result-img">
+
+<p>{{ counts }}</p>
+
+{% endif %}
+
+<a href="/">
+
+<button>Back Home</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>

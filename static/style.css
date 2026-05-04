@@ -1,0 +1,172 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", Arial;
+}
+
+/* Background */
+
+body{
+
+height:100vh;
+
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+color:white;
+
+}
+
+/* Glass Card */
+
+.card{
+
+background: rgba(255,255,255,0.08);
+
+border-radius:20px;
+
+padding:40px;
+
+width:600px;
+
+text-align:center;
+
+backdrop-filter: blur(15px);
+
+box-shadow:0 10px 40px rgba(0,0,0,0.5);
+
+animation: fadeIn 1s ease;
+
+}
+
+/* Title */
+
+h1{
+
+font-size:32px;
+
+margin-bottom:10px;
+
+color:#00ffd5;
+
+}
+
+/* Subtitle */
+
+p{
+
+margin-bottom:25px;
+
+color:#ddd;
+
+font-size:16px;
+
+}
+
+/* Dropdown */
+
+select{
+
+width:80%;
+
+padding:12px;
+
+border-radius:10px;
+
+border:none;
+
+font-size:16px;
+
+margin-bottom:20px;
+
+background:#1c2b33;
+
+color:white;
+
+}
+
+/* File input */
+
+input[type="file"]{
+
+margin:20px;
+
+color:white;
+
+}
+
+/* Buttons */
+
+button{
+
+background: linear-gradient(45deg,#00ffd5,#00b4ff);
+
+border:none;
+
+padding:12px 30px;
+
+border-radius:30px;
+
+font-size:16px;
+
+font-weight:bold;
+
+color:black;
+
+cursor:pointer;
+
+transition:0.3s;
+
+margin:10px;
+
+}
+
+button:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 20px #00ffd5;
+
+}
+
+/* Detection Image */
+
+.result-img{
+
+margin-top:20px;
+
+border-radius:15px;
+
+width:100%;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.7);
+
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}

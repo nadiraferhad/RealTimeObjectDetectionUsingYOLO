@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Object Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+```
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        width: 400px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        color: #333;
+    }
+
+    p {
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    select {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-bottom: 20px;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #2a5298;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #1e3c72;
+    }
+
+    .accuracy-box {
+        margin-top: 30px;
+        padding: 15px;
+        background: #f4f6f9;
+        border-radius: 10px;
+    }
+
+    .accuracy-box h3 {
+        margin-bottom: 10px;
+        color: #222;
+    }
+
+    .accuracy-box p {
+        margin: 5px 0;
+        font-weight: bold;
+    }
+
+    .plots-btn {
+        margin-top: 15px;
+        background: #28a745;
+    }
+
+    .plots-btn:hover {
+        background: #218838;
+    }
+
+</style>
+```
+
+</head>
+
+<body>
+
+<div class="card">
+
+```
+<h1>Real-Time Object Detection</h1>
+<p>Using YOLOv8 Deep Learning Model</p>
+
+<!-- MODE SELECTION -->
+<form action="/select" method="post">
+
+    <select name="mode" required>
+        <option value="">Select Detection Mode</option>
+        <option value="webcam">📷 Live Webcam</option>
+        <option value="image">🖼 Image Upload</option>
+        <option value="video">🎥 Video Upload</option>
+    </select>
+
+    <button type="submit">Start Detection</button>
+
+</form>
+
+<!-- ACCURACY DISPLAY -->
+<div class="accuracy-box">
+
+    <h3>Model Performance</h3>
+
+    <p>mAP@50: {{ (accuracy.mAP50 * 100) | round(2) }}%</p>
+    <p>mAP@50-95: {{ (accuracy.mAP * 100) | round(2) }}%</p>
+
+    <a href="/plots">
+        <button class="plots-btn">📊 View Training Analysis</button>
+    </a>
+
+</div>
+```
+
+</div>
+
+</body>
+
+</html>
